@@ -1,0 +1,11 @@
+environment           = "prod"
+location              = "eastus"
+resource_group_name   = "rg-vm-modular-prod"
+vm_name               = "learning-vm-prod"
+vm_size               = "Standard_B2s"
+virtual_network_cidr  = "10.20.0.0/16"
+subnet_cidr           = "10.20.1.0/24"
+allow_ssh_from_cidrs  = ["203.0.113.0/24"]
+enable_public_ip      = true
+default_username      = "devuser"
+default_password      = "ChangeMe!Strong123"

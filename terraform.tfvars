@@ -1,0 +1,12 @@
+project_name          = "vm-modular"
+environment           = "dev"
+location              = "eastus"
+resource_group_name   = "rg-vm-modular"
+vm_name               = "learning-vm"
+vm_size               = "Standard_B1s"
+virtual_network_cidr  = "10.10.0.0/16"
+subnet_cidr           = "10.10.1.0/24"
+allow_ssh_from_cidrs  = ["0.0.0.0/0"]
+enable_public_ip      = true
+default_username      = "devuser"
+default_password      = "DevOps!1234"
